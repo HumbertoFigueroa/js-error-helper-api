@@ -1,0 +1,24 @@
+{
+  "name": "js-error-helper-api",
+  "version": "1.0.0",
+  "description": "API REST simple para explicar errores comunes de JavaScript y frontend.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "javascript",
+    "express",
+    "api",
+    "errors"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
